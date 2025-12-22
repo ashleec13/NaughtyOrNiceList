@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap');
+
+/* Base styles */
+:root {
+  --bg: #1b5e20;
+  --text: #ffffff;
+  --muted: rgba(255,255,255,0.8);
+  --link: #ffd54a;
+  --link-hover: #fff176;
+  --heading: #e6f7ea;
+}
+
+body {
+  background-color: var(--bg); /* dark green */
+  color: var(--text); /* default text color */
+  font-family: 'Inter', "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--heading); /* slightly off-white */
+  margin-top: 0;
+  font-family: 'Merriweather', Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
+
+/* Links */
+a {
+  color: #ffd54a; /* warm yellow */
+}
+a:hover {
+  color: #fff176;
+  text-decoration: underline;
+}
+
+/* Optional utility classes */
+.text-dark {
+  color: #0b3b15;
+}
+.text-muted {
+  color: rgba(255,255,255,0.8);
+}
+
+/* Card — warm Christmassy background and contrast */
+.card {
+  background: linear-gradient(180deg, #fffaf0 0%, #fff4e6 100%); /* warm cream */
+  color: #0b3b15; /* dark green text for contrast */
+  border: 1px solid rgba(11,59,21,0.08);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(11,59,21,0.12);
+  overflow: hidden;
+}
+
+.card .card-body {
+  background: transparent;
+  color: inherit;
+}
+
+.card .card-title,
+.card .card-text,
+.card label,
+.form-label {
+  color: #0b3b15;
+}
+
+/* Make success button slightly darker so it stands out on the green background */
+.btn-success {
+  background-color: #2e7d32;
+  border-color: #27632a;
+}
+
+/* Images — make them smaller and responsive */
+.card-img-top {
+  max-width: 220px; /* limit size on larger screens */
+  width: auto;
+  height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 576px) {
+  .card-img-top {
+    max-width: 140px;
+  }
+}
+
+/* Utility classes for other image sizes */
+img.small-img {
+  max-width: 120px;
+  height: auto;
+  display: inline-block;
+}
+
+img.thumb {
+  max-width: 80px;
+  height: auto;
+  border-radius: 6px;
+}
